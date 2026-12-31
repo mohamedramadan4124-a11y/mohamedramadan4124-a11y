@@ -6,6 +6,9 @@
 
 I build APIs, background workers and databases for web apps with TypeScript and Node.js.
 
+<a href="https://www.linkedin.com/in/mohamed-ramadan-870a54308/"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge" alt="LinkedIn profile" /></a>
+<a href="mailto:mohamed.ramadan.4124@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Mohamed" /></a>
+
 </div>
 
 ---
