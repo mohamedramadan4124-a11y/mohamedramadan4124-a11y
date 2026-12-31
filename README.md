@@ -116,9 +116,19 @@ A 2D arcade game made with three classmates.
 
 ### 🏘️ BASIRA
 
-A smart community app, built as a team graduation project. The repository is private. I worked on mobile sign-in, staff sessions and the resident screens.
+A smart community platform for residential compounds, built as a team graduation project. **My part was the mobile app**: I built most of its server side and connected the resident screens, first designed by a teammate, to real data.
 
-`Expo` · `Prisma`
+- **Accounts:** sign-up, login and password reset with a code sent by email
+- **Home and profile:** each resident sees only their own unit and activity
+- **Issue reports:** report a problem at home or in the compound, add a photo, pick the place on a map and follow its status
+- **Visitor passes:** request a pass for a guest, then share its QR code once it is approved
+- **Vehicles and gate log:** register a car and see its gate activity
+- **Maintenance staff:** a separate sign-in. Disabling an account ends its open sessions
+- **Tests:** automated tests for the resident screens and staff sign-in
+
+`React Native` · `Expo` · `TypeScript` · `NestJS` · `PostgreSQL` · `Prisma`
+
+The repository is private because it belongs to the team.
 
 ---
 
