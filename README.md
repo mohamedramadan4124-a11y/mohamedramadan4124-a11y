@@ -40,9 +40,9 @@ I'm looking for a role in **backend or full-stack development**, and I'm especia
 
 ### Databases
 
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma" alt="PostgreSQL, MongoDB, Redis and Prisma" />
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma" alt="PostgreSQL, MongoDB and Prisma" />
 
-**SQL Server · PostgreSQL · MongoDB · Redis · Prisma · TypeORM**
+**SQL Server · PostgreSQL · MongoDB · Prisma · TypeORM**
 
 ### Frontend and Mobile
 
@@ -77,19 +77,6 @@ I'm looking for a role in **backend or full-stack development**, and I'm especia
 ---
 
 ## 🚀 Featured Projects
-
-### 📊 [Portal Analytics Demo](https://github.com/mohamedramadan4124-a11y/portal-analytics-demo)
-
-An API that records how people use a staff website and turns it into Excel and PDF reports. A personal project with made-up data.
-
-**Highlights**
-- Saves events in groups, so a crashed worker loses none and counts none twice
-- Limits reports to analysts, and makes files in the background
-- Has 35 automated tests
-
-**Technologies:** `NestJS` · `TypeScript` · `SQL Server` · `Redis` · `Docker`
-
----
 
 ### 🎬 [Video to Reels](https://github.com/mohamedramadan4124-a11y/video-to-reels)
 
