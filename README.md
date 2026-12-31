@@ -21,7 +21,6 @@ I'm looking for a role in **backend or full-stack development**, and I'm especia
 
 🎓 **Bachelor of Computer Science, El Shorouk Academy** · 2023 – 2027 (expected)
 <br>📍 Cairo, Egypt
-<br>🌐 Arabic (native) · English (fluent)
 
 ---
 
@@ -47,9 +46,13 @@ I'm looking for a role in **backend or full-stack development**, and I'm especia
 
 ### Frontend and Mobile
 
-<img src="https://skillicons.dev/icons?i=react,tailwind" alt="React and Tailwind CSS" />
+<img src="https://skillicons.dev/icons?i=react,flutter,tailwind" alt="React, Flutter and Tailwind CSS" />
 
-**React · React Native · Expo · Tailwind CSS**
+**React · React Native · Expo · Flutter · Tailwind CSS**
+
+### APIs & Architecture
+
+**RESTful APIs · Authentication and Authorization · Background Jobs · Automated Testing**
 
 ### Tools
 
@@ -79,11 +82,14 @@ I'm looking for a role in **backend or full-stack development**, and I'm especia
 
 An API that records how people use a staff website and turns it into Excel and PDF reports. A personal project with made-up data.
 
+**Highlights**
 - Saves events in groups, so a crashed worker loses none and counts none twice
 - Limits reports to analysts, and makes files in the background
 - Has 35 automated tests
 
-`NestJS` · `TypeScript` · `SQL Server` · `Redis` · `Docker`
+**Technologies:** `NestJS` · `TypeScript` · `SQL Server` · `Redis` · `Docker`
+
+---
 
 ### 🎬 [Video to Reels](https://github.com/mohamedramadan4124-a11y/video-to-reels)
 
@@ -91,11 +97,14 @@ Turns long videos into short reels with captions. A two-person project; I built 
 
 <a href="https://github.com/mohamedramadan4124-a11y/video-to-reels"><img src="https://raw.githubusercontent.com/mohamedramadan4124-a11y/video-to-reels/main/docs/editor.jpg" alt="The Video to Reels editor" width="600" /></a>
 
+**Highlights**
 - User accounts and private video uploads
 - A background queue that restarts a job if the worker stops
 - Has 74 automated tests
 
-`NestJS` · `PostgreSQL` · `Prisma` · `FFmpeg` · `Docker`
+**Technologies:** `NestJS` · `PostgreSQL` · `Prisma` · `FFmpeg` · `Docker`
+
+---
 
 ### 🎓 [Droosak](https://github.com/mohamedramadan4124-a11y/droosak)
 
@@ -103,21 +112,30 @@ A learning platform where students unlock each video with a single-use access co
 
 <a href="https://github.com/mohamedramadan4124-a11y/droosak"><img src="https://raw.githubusercontent.com/mohamedramadan4124-a11y/droosak/main/docs/home.png" alt="The Droosak home page" width="600" /></a>
 
+**Highlights**
 - Two students can never claim the same code
 - Administrators manage educators, lectures and codes
+- Has 11 automated tests
 
-`React` · `Express` · `MongoDB` · `Clerk`
+**Technologies:** `React` · `Express` · `MongoDB` · `Clerk`
+
+**[View the code](https://github.com/mohamedramadan4124-a11y/droosak)**
+
+---
 
 ### 🎮 [OpenGL Obstacle Game](https://github.com/mohamedramadan4124-a11y/opengl-obstacle-game)
 
 A 2D arcade game made with three classmates.
 
-`Python` · `OpenGL`
+**Technologies:** `Python` · `OpenGL`
+
+---
 
 ### 🏘️ BASIRA
 
 A smart community platform for residential compounds, built as a team graduation project. **My part was the mobile app**: I built most of its server side and connected the resident screens, first designed by a teammate, to real data.
 
+**Highlights**
 - **Accounts:** sign-up, login and password reset with a code sent by email
 - **Home and profile:** each resident sees only their own unit and activity
 - **Issue reports:** report a problem at home or in the compound, add a photo, pick the place on a map and follow its status
@@ -126,14 +144,37 @@ A smart community platform for residential compounds, built as a team graduation
 - **Maintenance staff:** a separate sign-in. Disabling an account ends its open sessions
 - **Tests:** automated tests for the resident screens and staff sign-in
 
-`React Native` · `Expo` · `TypeScript` · `NestJS` · `PostgreSQL` · `Prisma`
+**Technologies:** `React Native` · `Expo` · `TypeScript` · `NestJS` · `PostgreSQL` · `Prisma`
 
 The repository is private because it belongs to the team.
 
 ---
 
+## 🌱 Focus Areas
+
+- Backend Development
+- Full-Stack Development
+- Systems Analysis
+- Financial Technology
+
+---
+
+## 🌐 Languages
+
+- 🇪🇬 Arabic (native)
+- 🇬🇧 English (fluent)
+
+---
+
+## 📫 Let's Connect
+
+I'm open to backend and full-stack roles. The Droosak code is public. The code for my other projects is private, and I'm happy to talk through my work in an interview.
+
 <div align="center">
 
-The code for these projects is private. I'm happy to walk through it in an interview.
+<a href="https://www.linkedin.com/in/mohamed-ramadan-870a54308/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn profile" /></a>
+<a href="mailto:mohamed.ramadan.4124@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Mohamed" /></a>
+
+⭐ Thanks for visiting my profile!
 
 </div>
