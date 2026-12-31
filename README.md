@@ -78,6 +78,21 @@ I'm looking for a role in **backend or full-stack development**, and I'm especia
 
 ## 🚀 Featured Projects
 
+### 📊 AAIB Portal Analytics
+
+An API I built during my internship at Arab African International Bank. It shows how an internal employee portal is used.
+
+**Highlights**
+- Records visits, searches and page navigation
+- Reports usage by day, week, month or custom dates
+- Exports reports to Excel and PDF
+
+**Technologies:** `Node.js` · `Express` · `SQL Server` · `TypeORM`
+
+The code is private because it was written for the bank.
+
+---
+
 ### 🎬 [Video to Reels](https://github.com/mohamedramadan4124-a11y/video-to-reels)
 
 Turns long videos into short reels with captions. A two-person project; I built the server and the video worker.
