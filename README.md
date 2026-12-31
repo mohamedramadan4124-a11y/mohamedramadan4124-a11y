@@ -1,24 +1,126 @@
-# Hi, I'm Mohamed Ramadan Mahrous
+<div align="center">
 
-**Backend developer** and computer science student at El Shorouk Academy, based in Cairo, Egypt. I build APIs and web apps with TypeScript and Node.js, and I'm interested in fintech.
+# 👋 Hi, I'm Mohamed Ramadan Mahrous
 
-## Featured projects
+### Backend Developer
 
-| Project | What it does | Built with |
-|---|---|---|
-| **[Portal Analytics Demo](https://github.com/mohamedramadan4124-a11y/portal-analytics-demo)** | Activity tracking API that batches events through Redis and makes Excel and PDF reports. Personal project with made-up data | NestJS, SQL Server, Redis, Docker |
-| **[Video to Reels](https://github.com/mohamedramadan4124-a11y/video-to-reels)** | Turns long videos into short reels with captions. Two-person project; I built the server and video worker | NestJS, PostgreSQL, FFmpeg, Docker |
-| **[Droosak](https://github.com/mohamedramadan4124-a11y/droosak)** | Learning platform where each video unlocks with a single-use access code | React, Express, MongoDB, Clerk |
-| **[OpenGL Obstacle Game](https://github.com/mohamedramadan4124-a11y/opengl-obstacle-game)** | 2D arcade game made with three classmates | Python, OpenGL |
-| **BASIRA** (private team repository) | Smart community graduation project; I worked on mobile sign-in, staff sessions and resident screens | Expo, Prisma |
+I build APIs, background workers and databases for web apps with TypeScript and Node.js.
 
-The code for these projects is private. I can walk through it in an interview.
+</div>
 
-## Tech stack
+---
 
-| Area | Tools |
-|---|---|
-| Languages | TypeScript, JavaScript, Python, C++, C# |
-| Backend | Node.js, NestJS, Express |
-| Frontend and mobile | React, React Native, Expo |
-| Data | SQL Server, PostgreSQL, MongoDB, Redis, Prisma, TypeORM |
+## 👨‍💻 About Me
+
+I'm a computer science student and backend developer. I like the parts of an app that users don't see: saving data safely, keeping it private, and making sure work isn't lost when something fails.
+
+I'm looking for a role in **backend or full-stack development**, and I'm especially interested in **fintech**.
+
+🎓 **Bachelor of Computer Science, El Shorouk Academy** · 2023 – 2027 (expected)
+<br>📍 Cairo, Egypt
+<br>🌐 Arabic (native) · English (fluent)
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=ts,js,py,cpp,cs" alt="TypeScript, JavaScript, Python, C++ and C#" />
+
+**TypeScript · JavaScript · Python · C++ · C#**
+
+### Backend
+
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express" alt="Node.js, NestJS and Express" />
+
+**Node.js · NestJS · Express**
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma" alt="PostgreSQL, MongoDB, Redis and Prisma" />
+
+**SQL Server · PostgreSQL · MongoDB · Redis · Prisma · TypeORM**
+
+### Frontend and Mobile
+
+<img src="https://skillicons.dev/icons?i=react,tailwind" alt="React and Tailwind CSS" />
+
+**React · React Native · Expo · Tailwind CSS**
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,docker" alt="Git, GitHub and Docker" />
+
+**Git · GitHub · Docker**
+
+---
+
+## 💼 Experience
+
+### Backend Software Engineering Intern, Arab African International Bank (AAIB)
+
+**Jul 2026 – Aug 2026 · Digital Factory**
+
+- Worked with the engineering team on REST APIs and SQL Server queries for an internal employee portal.
+
+### Presentation Team Leader, Enactus Shorouk Academy
+
+- Helped new presenters practise project pitches, and presented at Mini NC 2024.
+
+---
+
+## 🚀 Featured Projects
+
+### 📊 [Portal Analytics Demo](https://github.com/mohamedramadan4124-a11y/portal-analytics-demo)
+
+An API that records how people use a staff website and turns it into Excel and PDF reports. A personal project with made-up data.
+
+- Saves events in groups, so a crashed worker loses none and counts none twice
+- Limits reports to analysts, and makes files in the background
+- Has 35 automated tests
+
+`NestJS` · `TypeScript` · `SQL Server` · `Redis` · `Docker`
+
+### 🎬 [Video to Reels](https://github.com/mohamedramadan4124-a11y/video-to-reels)
+
+Turns long videos into short reels with captions. A two-person project; I built the server and the video worker.
+
+<a href="https://github.com/mohamedramadan4124-a11y/video-to-reels"><img src="https://raw.githubusercontent.com/mohamedramadan4124-a11y/video-to-reels/main/docs/editor.jpg" alt="The Video to Reels editor" width="600" /></a>
+
+- User accounts and private video uploads
+- A background queue that restarts a job if the worker stops
+- Has 74 automated tests
+
+`NestJS` · `PostgreSQL` · `Prisma` · `FFmpeg` · `Docker`
+
+### 🎓 [Droosak](https://github.com/mohamedramadan4124-a11y/droosak)
+
+A learning platform where students unlock each video with a single-use access code.
+
+<a href="https://github.com/mohamedramadan4124-a11y/droosak"><img src="https://raw.githubusercontent.com/mohamedramadan4124-a11y/droosak/main/docs/home.png" alt="The Droosak home page" width="600" /></a>
+
+- Two students can never claim the same code
+- Administrators manage educators, lectures and codes
+
+`React` · `Express` · `MongoDB` · `Clerk`
+
+### 🎮 [OpenGL Obstacle Game](https://github.com/mohamedramadan4124-a11y/opengl-obstacle-game)
+
+A 2D arcade game made with three classmates.
+
+`Python` · `OpenGL`
+
+### 🏘️ BASIRA
+
+A smart community app, built as a team graduation project. The repository is private. I worked on mobile sign-in, staff sessions and the resident screens.
+
+`Expo` · `Prisma`
+
+---
+
+<div align="center">
+
+The code for these projects is private. I'm happy to walk through it in an interview.
+
+</div>
